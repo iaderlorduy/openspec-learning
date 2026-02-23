@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(head:*)",
+      "Bash(openspec status:*)",
+      "Bash(npx tsc:*)",
+      "Bash(tail:*)"
+    ]
+  }
+}
